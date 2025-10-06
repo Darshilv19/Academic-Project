@@ -1,0 +1,7 @@
+Steps:
+(1) Run python script
+
+python app.py
+
+(2) Open web page in browser
+http://127.0.0.1:5000
